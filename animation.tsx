@@ -1,3 +1,6 @@
+// If you want to use it you have to install "fremar mention"
+// এখানে মূলত কি হচ্ছে: অ্যানিমেশন এর একটা কার্ড বানানো হয়েছে যেটা বাম থেকে ডানে যেতে থাকবে
+
 import { motion } from "framer-motion";
 import { useState, useEffect } from "react";
 
